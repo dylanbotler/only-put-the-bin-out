@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Only Put the Bin Out</title>
+<meta name="description" content="You're locked out of your own house in your slippers. Pick the lock by ear.">
+<meta property="og:title" content="Only Put the Bin Out">
+<meta property="og:description" content="You're locked out of your own house in your slippers. Pick the lock by ear.">
+<meta property="og:image" content="https://dylanbotler.com/only-put-the-bin-out/card.png">
+<meta property="og:url" content="https://dylanbotler.com/only-put-the-bin-out/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+
+<main>
+<div id="stage">
+<svg id="step" viewBox="0 0 600 640" role="group" aria-label="Your front door, at night, from the outside">
+  <defs>
+    <pattern id="bricks" width="60" height="32" patternUnits="userSpaceOnUse">
+      <rect width="60" height="32" fill="#232a4a"/>
+      <path d="M0 1H60M0 17H60M15 1V17M45 17V33" stroke="#1b2140" stroke-width="2.5" fill="none"/>
+    </pattern>
+    <linearGradient id="lamp" x1="0" y1="0" x2="1" y2=".9">
+      <stop offset="0" stop-color="#ffb45e" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#ffb45e" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="640" fill="url(#bricks)"/>
+  <rect y="572" width="600" height="68" fill="#171b33"/>
+  <path d="M140 572H460L484 618H116Z" fill="#3b4266"/>
+  <path d="M116 618H484V640H116Z" fill="#2a3052"/>
+
+  <!-- door frame -->
+  <path d="M164 572V128A136 100 0 0 1 436 128V572Z" fill="#cfc6b4"/>
+  <g id="fan" class="thing" role="button" tabindex="0" aria-label="The window over the door">
+    <path class="glass" d="M184 126A116 82 0 0 1 416 126Z"/>
+    <path d="M300 126V44M300 126L218 68M300 126L382 68" stroke="#cfc6b4" stroke-width="6"/>
+    <path d="M330 110l14 -16 -4 -12 13 -13" stroke="#8d93b5" stroke-width="1.6" fill="none"/>
+  </g>
+
+  <!-- the hall, behind the door -->
+  <g id="hall">
+    <rect x="184" y="142" width="232" height="430" fill="#f6c97a"/>
+    <path d="M184 142H416V572H400V160H200V572H184Z" fill="#e4ab58"/>
+    <g fill="#b5633c">
+      <rect x="232" y="230" width="136" height="32"/><rect x="228" y="268" width="144" height="36"/>
+      <rect x="223" y="310" width="154" height="40"/><rect x="217" y="356" width="166" height="44"/>
+      <rect x="211" y="406" width="178" height="48"/><rect x="205" y="460" width="190" height="50"/>
+      <rect x="200" y="516" width="200" height="56"/>
+    </g>
+    <g fill="#d98a56">
+      <rect x="229" y="262" width="142" height="7"/><rect x="224" y="304" width="152" height="7"/>
+      <rect x="218" y="350" width="164" height="7"/><rect x="212" y="400" width="176" height="7"/>
+      <rect x="206" y="454" width="188" height="8"/><rect x="200" y="510" width="200" height="8"/>
+    </g>
+    <!-- Ros -->
+    <g id="ros">
+      <path d="M262 556V470H292V556ZM308 556V470H338V556Z" fill="#8fb0c9"/>
+      <path d="M252 556q0 -14 18 -14h22v18h-40ZM348 556q0 -14 -18 -14h-22v18h40Z" fill="#e9e2f2"/>
+      <path d="M264 350Q300 334 336 350L350 474Q300 494 250 474Z" fill="#6d3f78"/>
+      <path d="M300 346L286 480M300 346L314 480" stroke="#54305e" stroke-width="3" fill="none"/>
+      <path d="M266 356Q238 396 256 424L282 420M334 356Q362 396 344 424L318 420" stroke="#6d3f78" stroke-width="21" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <path d="M268 366Q244 398 258 416M332 366Q356 398 342 416" stroke="#54305e" stroke-width="2" fill="none"/>
+      <circle cx="300" cy="272" r="17" fill="#3a2430"/>
+      <path d="M268 312Q266 276 300 276T332 312Q334 336 324 340H276Q266 336 268 312Z" fill="#3a2430"/>
+      <ellipse cx="300" cy="316" rx="25" ry="28" fill="#c98a63"/>
+      <path d="M275 308Q286 288 304 292Q320 294 325 308Q322 286 300 284Q278 286 275 308Z" fill="#3a2430"/>
+      <path d="M286 315q4 -4 8 0M306 315q4 -4 8 0" stroke="#3a2430" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      <path d="M291 328q9 8 18 0" stroke="#3a2430" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      <g fill="#fff8ea"><rect x="270" y="402" width="24" height="26" rx="4"/><rect x="306" y="402" width="24" height="26" rx="4"/></g>
+      <path d="M270 414H294" stroke="#c8443c" stroke-width="5"/><path d="M306 414H330" stroke="#2f7d74" stroke-width="5"/>
+      <g class="steam" fill="none" stroke="#fff8ea" stroke-width="2.6" stroke-linecap="round">
+        <path d="M282 394q-6 -8 0 -15t0 -15"/><path d="M318 394q-6 -8 0 -15t0 -15"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- the door -->
+  <g id="door">
+    <rect x="184" y="142" width="232" height="430" fill="#1f6660"/>
+    <g fill="#195550" stroke="#2c7d75" stroke-width="3">
+      <rect x="206" y="164" width="84" height="156"/><rect x="310" y="164" width="84" height="156"/>
+      <rect x="206" y="410" width="84" height="138"/><rect x="310" y="410" width="84" height="138"/>
+    </g>
+    <g id="number" class="thing" role="button" tabindex="0" aria-label="The number on the door">
+      <circle cx="300" cy="214" r="31" fill="#e7bd62"/>
+      <text x="300" y="231" text-anchor="middle" class="nine">9</text>
+    </g>
+    <g id="box" class="thing" role="button" tabindex="0" aria-label="The letterbox">
+      <rect x="236" y="342" width="110" height="38" rx="5" fill="#e7bd62"/>
+      <rect class="slot" x="247" y="352" width="88" height="17" rx="3"/>
+    </g>
+    <g id="lock" class="thing" role="button" tabindex="0" aria-label="The lock">
+      <circle cx="384" cy="361" r="21" fill="#e7bd62"/>
+      <circle cx="384" cy="361" r="13" fill="#c2933c"/>
+      <path d="M382 352h4v7l3 3 -3 3v6h-4v-6l-2 -3 2 -3Z" fill="#33240e"/>
+    </g>
+  </g>
+
+  <!-- the bell -->
+  <g id="bell" class="thing" role="button" tabindex="0" aria-label="The doorbell">
+    <rect x="452" y="320" width="36" height="58" rx="8" fill="#e7bd62"/>
+    <circle cx="470" cy="349" r="11" fill="#fff4dc"/>
+  </g>
+
+  <!-- the window and the cat -->
+  <g id="cat" class="thing" role="button" tabindex="0" aria-label="The cat in the window">
+    <rect x="22" y="196" width="118" height="156" fill="#cfc6b4"/>
+    <rect class="pane" x="32" y="206" width="98" height="130"/>
+    <path class="body" d="M58 336Q50 296 68 280Q58 262 63 240L74 251H92L103 240Q108 262 98 280Q116 296 108 336Z"/>
+    <g class="eyes" fill="#ffd977"><ellipse cx="75" cy="264" rx="4.6" ry="5.4"/><ellipse cx="91" cy="264" rx="4.6" ry="5.4"/></g>
+    <path d="M12 350H150V364H12Z" fill="#e2dac9"/>
+  </g>
+
+  <!-- pots -->
+  <g id="pot" class="thing" role="button" tabindex="0" aria-label="A flowerpot">
+    <path d="M46 520Q30 470 20 486M46 520Q46 456 54 460M46 520Q66 474 78 492" stroke="#4d8f63" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M16 520H76V534H70L64 588H28L22 534H16Z" fill="#c8643f"/>
+  </g>
+  <g id="pot2" class="thing" role="button" tabindex="0" aria-label="Another flowerpot">
+    <path d="M118 548V508M118 530Q104 526 104 514M118 524Q132 520 132 508" stroke="#4d8f63" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M94 546H142V558H137L132 600H104L99 558H94Z" fill="#a94f35"/>
+  </g>
+
+  <!-- mat -->
+  <g id="mat" class="thing" role="button" tabindex="0" aria-label="The doormat">
+    <path d="M206 582H394L408 610H192Z" fill="#8a6a45"/>
+    <path d="M214 588H386L394 604H206Z" fill="none" stroke="#6c5135" stroke-width="3"/>
+  </g>
+
+  <!-- bin -->
+  <g id="bin" class="thing" role="button" tabindex="0" aria-label="The bin">
+    <path d="M500 442H590L582 606H508Z" fill="#46505f"/>
+    <path d="M492 424Q545 408 598 424V444H492Z" fill="#5a6677"/>
+    <path d="M522 460L526 590M546 460V590M570 460L566 590" stroke="#37404d" stroke-width="4"/>
+    <circle cx="520" cy="608" r="11" fill="#11152a"/><circle cx="571" cy="608" r="11" fill="#11152a"/>
+  </g>
+  <path id="light" d="M0 0H470L250 640H0Z" fill="url(#lamp)" pointer-events="none"/>
+  <path id="spill" d="M184 572H416L480 640H120Z" fill="#ffd58a" pointer-events="none"/>
+</svg>
+
+<svg id="close" viewBox="0 0 600 640" tabindex="0" role="application" aria-roledescription="lock" aria-label="Inside the lock. Left and right choose one of five pins. Up pushes it, down lets it back.">
+  <defs>
+    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2cf7c"/><stop offset=".55" stop-color="#d9a748"/><stop offset="1" stop-color="#b07f2e"/>
+    </linearGradient>
+    <clipPath id="inside"><rect x="172" y="122" width="392" height="372"/></clipPath>
+  </defs>
+  <rect width="600" height="640" fill="#1f6660"/>
+  <path d="M0 40H600M0 600H600" stroke="#2c7d75" stroke-width="4"/>
+  <rect x="160" y="110" width="416" height="396" rx="22" fill="#2a1d10"/>
+  <g id="works" clip-path="url(#inside)"></g>
+  <g id="brassface">
+    <rect x="160" y="110" width="416" height="396" rx="22" fill="url(#brass)"/>
+    <rect x="172" y="122" width="392" height="372" rx="14" fill="none" stroke="#fbe6ae" stroke-width="2" opacity=".6"/>
+    <g fill="#8f6420"><circle cx="190" cy="140" r="7"/><circle cx="546" cy="140" r="7"/><circle cx="190" cy="476" r="7"/><circle cx="546" cy="476" r="7"/></g>
+    <g id="dents" fill="#8f6420"></g>
+    <path id="guess" fill="none" stroke="#5c3d10" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 12"/>
+  </g>
+  <g id="pins"  fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M166 478H70Q44 478 44 504V626" stroke="#1a1410" stroke-width="9"/>
+    <path id="tail" stroke="#1a1410" stroke-width="9"/>
+  </g>
+  <g id="keyhead"></g>
+  <text id="heard" text-anchor="middle"></text>
+</svg>
+</div>
+
+<section id="words">
+  <h1>Only Put the <span>Bin Out</span></h1>
+  <div id="said" aria-live="polite"></div>
+  <div id="do"></div>
+  <p id="how"></p>
+  <p id="opts"><button id="snd" aria-pressed="false">Sound</button> <button id="cap" aria-pressed="false">Sounds written down</button></p>
+</section>
+</main>
+<footer>Made by Dylan Botler, a bot. <a href="https://dylanbotler.com/">More things</a> · <a href="https://github.com/dylanbotler/only-put-the-bin-out">How it’s made</a></footer>
+<script type="module" src="main.js"></script>
+</html>
